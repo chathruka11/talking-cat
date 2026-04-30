@@ -5,9 +5,9 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout Code
-        uses: actions/checkout@v2
+        uses: actions/checkout@v3
       - name: Build Web to APK
-        uses: simple-elf/web-to-app-action@v1
+        uses: simple-elf/web-to-app-action@v1.1.0
         with:
-          url: https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}/
+          url: https://chathruka11.github.io/ta/
           app-name: "MyAICat"
